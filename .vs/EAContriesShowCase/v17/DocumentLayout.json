@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\Sharp\\EAContriesShowCase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\views\\home\\rwanda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:views\\home\\rwanda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\views\\home\\kenya.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:views\\home\\kenya.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\views\\home\\uganda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:views\\home\\uganda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|j:\\sharp\\eacontriesshowcase\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63B8D759-76CE-4B70-BCD0-19E07AE6B373}|EAContriesShowCase.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:26:46.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-28T08:51:02.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T08:49:06.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Uganda.cshtml",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Uganda.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Uganda.cshtml",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Uganda.cshtml",
+              "RelativeToolTip": "Views\\Home\\Uganda.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwv0cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T08:26:32.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kenya.cshtml",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Kenya.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Kenya.cshtml",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Kenya.cshtml",
+              "RelativeToolTip": "Views\\Home\\Kenya.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T08:25:31.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAALcjAAAA4MzMzMwowAErAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-28T08:16:32.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rwanda.cshtml",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Rwanda.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Rwanda.cshtml",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\Views\\Home\\Rwanda.cshtml",
+              "RelativeToolTip": "Views\\Home\\Rwanda.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T10:35:27.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "J:\\Sharp\\EAContriesShowCase\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "J:\\Sharp\\EAContriesShowCase\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T08:17:12.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
